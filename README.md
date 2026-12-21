@@ -50,6 +50,27 @@ Building, breaking, and understanding systems — one experiment at a time.
 
 ---
 
+## 🌍 Open-Source Contributions
+
+### Merged
+| Project | Contribution | Type |
+| :--- | :--- | :--- |
+| [manasseh-fikadu/bield](https://github.com/manasseh-fikadu/bield/pull/234) | Show `bield` user in Docker permission hint | Bugfix |
+| [lucas-gonzales-dev/pkgpls](https://github.com/lucas-gonzales-dev/pkgpls/pull/16) | Support Fedora and Alpine in `tests/e2e/go-source.sh` | E2E Tests |
+| [Aethelgard-Systems/agent-postbox](https://github.com/Aethelgard-Systems/agent-postbox/pull/22) | Add offline `Dockerfile.test` for reproducible tests | Docker / Testing |
+| [hariom123-dev/Warden-AI](https://github.com/hariom123-dev/Warden-AI/pull/5) | Add `Dockerfile` and `docker-compose.yml` for one-command local setup | Docker |
+
+### In Review (Open)
+| Project | Contribution | Type |
+| :--- | :--- | :--- |
+| [docker/docs](https://github.com/docker/docs/pull/27010) | Update sandbox security defaults for network presets | Docs |
+| [kedacore/keda-docs](https://github.com/kedacore/keda-docs/pull/1917) | Update `ScaledJob` rollout strategy supported values | CNCF Docs |
+| [nextcloud/docker](https://github.com/nextcloud/docker/pull/2609) | Block access to metadata files in Nginx examples | Security / Docker |
+| [lucas-gonzales-dev/pkgpls](https://github.com/lucas-gonzales-dev/pkgpls/pull/18) | Support Fedora and Alpine in `tests/e2e/npm-source.sh` | E2E Tests |
+| [nextcloud/documentation](https://github.com/nextcloud/documentation/pull/15466) | Clarify dependency injection in PHP tests | Docs |
+
+---
+
 ## 📊 GitHub Analytics
 
 <p align="center">
@@ -58,7 +79,7 @@ Building, breaking, and understanding systems — one experiment at a time.
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.vercel.app?user=Epic-Drytu&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=Epic-Drytu&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </p>
 
 ---
