@@ -1,47 +1,63 @@
-# Hey, I'm Drytu 👋
+<h1 align="center">Hey, I'm Harshil 👋</h1>
 
-### Cloud & Infrastructure Engineering | Linux | Python | AWS
+<h3 align="center">Cloud &amp; Infrastructure Engineering | Linux | Python | AWS</h3>
 
-Building, breaking, and understanding systems — one experiment at a time.
+<p align="center">
+  Building, breaking, and understanding systems — one experiment at a time.
+</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Cloud+%26+DevOps+Learner;Exploring+Linux+and+Networking;Automating+with+Python;Building+Resilient+Systems)](https://git.io/typing-svg)
-
----
-
-## 👨‍💻 About Me
-
-- 🌱 Learning cloud computing, Linux, networking, and DevOps.
-- ☁️ Exploring AWS and cloud infrastructure fundamentals.
-- 🐍 Using Python and shell scripting to automate repetitive tasks.
-- 🐳 Learning containerization and deployment workflows with Docker.
-- 🔧 Interested in reliability, monitoring, troubleshooting, and distributed systems.
-- 🎯 Working toward a software, cloud, or infrastructure engineering internship.
-
-> I believe in learning by building, testing failures, and documenting what I discover.
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=20&amp;duration=3000&amp;pause=1000&amp;color=00F7FF&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Cloud+%26+DevOps+Learner;Exploring+Linux+and+Networking;Automating+with+Python;Building+Resilient+Systems" alt="Typing SVG" />
+  </a>
+</p>
 
 ---
 
-## 🛠️ Tech Stack
+<h2 align="center">👨‍💻 About Me</h2>
 
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white)
+<p align="center">
+  🌱 Learning cloud computing, Linux, networking, and DevOps.<br/>
+  ☁️ Exploring AWS and cloud infrastructure fundamentals.<br/>
+  🐍 Using Python and shell scripting to automate repetitive tasks.<br/>
+  🐳 Learning containerization and deployment workflows with Docker.<br/>
+  🔧 Interested in reliability, monitoring, troubleshooting, and distributed systems.<br/>
+  🎯 Working toward a software, cloud, or infrastructure engineering internship.
+</p>
 
-### Cloud & Infrastructure
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-### Networking & Tools
-![Networking](https://img.shields.io/badge/Computer_Networks-0078D4?style=for-the-badge&logo=cisco&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+<p align="center">
+  <i>I believe in learning by building, testing failures, and documenting what I discover.</i>
+</p>
 
 ---
 
-## 🚀 Featured Projects
+<h2 align="center">🛠️ Tech Stack</h2>
+
+<h3 align="center">Languages</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&amp;logo=c&amp;logoColor=black" alt="C" />
+  <img src="https://img.shields.io/badge/Bash-121011?style=for-the-badge&amp;logo=gnubash&amp;logoColor=white" alt="Bash" />
+</p>
+
+<h3 align="center">Cloud &amp; Infrastructure</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&amp;logo=amazonwebservices&amp;logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&amp;logo=linux&amp;logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
+</p>
+
+<h3 align="center">Networking &amp; Tools</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Computer_Networks-0078D4?style=for-the-badge&amp;logo=cisco&amp;logoColor=white" alt="Networking" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&amp;logo=visualstudiocode&amp;logoColor=white" alt="VS Code" />
+</p>
+
+---
+
+<h2 align="center">🚀 Featured Projects</h2>
 
 <p align="center">
   <a href="https://github.com/Epic-Drytu/ContainerCard"><img src="assets/featured-containercard.svg" width="48%" alt="ContainerCard: nine Docker images compared by size and Trivy findings." /></a>&nbsp;&nbsp;
@@ -50,41 +66,79 @@ Building, breaking, and understanding systems — one experiment at a time.
 
 ---
 
-## 🌍 Open-Source Contributions
+<h2 align="center">🌍 Open Source</h2>
 
-### Merged
-| Project | Contribution | Type |
-| :--- | :--- | :--- |
-| [manasseh-fikadu/bield](https://github.com/manasseh-fikadu/bield/pull/234) | Show `bield` user in Docker permission hint | Bugfix |
-| [lucas-gonzales-dev/pkgpls](https://github.com/lucas-gonzales-dev/pkgpls/pull/16) | Support Fedora and Alpine in `tests/e2e/go-source.sh` | E2E Tests |
-| [Aethelgard-Systems/agent-postbox](https://github.com/Aethelgard-Systems/agent-postbox/pull/22) | Add offline `Dockerfile.test` for reproducible tests | Docker / Testing |
-| [hariom123-dev/Warden-AI](https://github.com/hariom123-dev/Warden-AI/pull/5) | Add `Dockerfile` and `docker-compose.yml` for one-command local setup | Docker |
-
-### In Review (Open)
-| Project | Contribution | Type |
-| :--- | :--- | :--- |
-| [docker/docs](https://github.com/docker/docs/pull/27010) | Update sandbox security defaults for network presets | Docs |
-| [kedacore/keda-docs](https://github.com/kedacore/keda-docs/pull/1917) | Update `ScaledJob` rollout strategy supported values | CNCF Docs |
-| [nextcloud/docker](https://github.com/nextcloud/docker/pull/2609) | Block access to metadata files in Nginx examples | Security / Docker |
-| [lucas-gonzales-dev/pkgpls](https://github.com/lucas-gonzales-dev/pkgpls/pull/18) | Support Fedora and Alpine in `tests/e2e/npm-source.sh` | E2E Tests |
-| [nextcloud/documentation](https://github.com/nextcloud/documentation/pull/15466) | Clarify dependency injection in PHP tests | Docs |
+<table align="center">
+<tr>
+<td align="center" width="25%">
+  <a href="https://github.com/lucas-gonzales-dev/pkgpls"><img src="https://github.com/lucas-gonzales-dev.png" width="64" alt="pkgpls"/></a><br/>
+  <b>pkgpls</b><br/>
+  <sub>Linux package CLI · E2E tests</sub><br/><br/>
+  <a href="https://github.com/lucas-gonzales-dev/pkgpls/pulls?q=is%3Apr+author%3AEpic-Drytu+is%3Amerged"><img src="https://img.shields.io/badge/3-merged-2ea44f?style=flat-square" alt="3 merged PRs in pkgpls"/></a>
+</td>
+<td align="center" width="25%">
+  <a href="https://github.com/manasseh-fikadu/bield"><img src="https://github.com/manasseh-fikadu.png" width="64" alt="bield"/></a><br/>
+  <b>bield</b><br/>
+  <sub>Tailnet control plane · Docker</sub><br/><br/>
+  <a href="https://github.com/manasseh-fikadu/bield/pull/234"><img src="https://img.shields.io/badge/1-merged-2ea44f?style=flat-square" alt="1 merged PR in bield"/></a>
+</td>
+<td align="center" width="25%">
+  <a href="https://github.com/Aethelgard-Systems/agent-postbox"><img src="https://github.com/Aethelgard-Systems.png" width="64" alt="agent-postbox"/></a><br/>
+  <b>agent-postbox</b><br/>
+  <sub>Offline Docker test setup</sub><br/><br/>
+  <a href="https://github.com/Aethelgard-Systems/agent-postbox/pull/22"><img src="https://img.shields.io/badge/1-merged-2ea44f?style=flat-square" alt="1 merged PR in agent-postbox"/></a>
+</td>
+<td align="center" width="25%">
+  <a href="https://github.com/hariom123-dev/Warden-AI"><img src="https://github.com/hariom123-dev.png" width="64" alt="Warden-AI"/></a><br/>
+  <b>Warden-AI</b><br/>
+  <sub>Docker &amp; Compose setup</sub><br/><br/>
+  <a href="https://github.com/hariom123-dev/Warden-AI/pull/5"><img src="https://img.shields.io/badge/1-merged-2ea44f?style=flat-square" alt="1 merged PR in Warden-AI"/></a>
+</td>
+</tr>
+<tr>
+<td align="center" width="25%">
+  <a href="https://github.com/docker/docs"><img src="https://github.com/docker.png" width="64" alt="Docker Docs"/></a><br/>
+  <b>Docker Docs</b><br/>
+  <sub>security defaults docs</sub><br/><br/>
+  <a href="https://github.com/docker/docs/pull/27010"><img src="https://img.shields.io/badge/1-in%20review-e3b341?style=flat-square" alt="1 PR in review in Docker Docs"/></a>
+</td>
+<td align="center" width="25%">
+  <a href="https://github.com/kedacore/keda-docs"><img src="https://github.com/kedacore.png" width="64" alt="KEDA"/></a><br/>
+  <b>KEDA</b><br/>
+  <sub>CNCF · autoscaling docs</sub><br/><br/>
+  <a href="https://github.com/kedacore/keda-docs/pull/1917"><img src="https://img.shields.io/badge/1-in%20review-e3b341?style=flat-square" alt="1 PR in review in KEDA"/></a>
+</td>
+<td align="center" width="25%">
+  <a href="https://github.com/nextcloud"><img src="https://github.com/nextcloud.png" width="64" alt="Nextcloud"/></a><br/>
+  <b>Nextcloud</b><br/>
+  <sub>Docker Nginx &amp; docs</sub><br/><br/>
+  <a href="https://github.com/search?q=is%3Apr+author%3AEpic-Drytu+org%3Anextcloud+is%3Aopen&amp;type=pullrequests"><img src="https://img.shields.io/badge/2-in%20review-e3b341?style=flat-square" alt="2 PRs in review in Nextcloud"/></a>
+</td>
+<td align="center" width="25%">
+  <a href="https://github.com/cncf"><img src="https://github.com/cncf.png" width="64" alt="CNCF"/></a><br/>
+  <b>Next Up</b><br/>
+  <sub>Kubescape · Krkn (CNCF)</sub><br/><br/>
+  <a href="https://github.com/cncf"><img src="https://img.shields.io/badge/starting-now-0969da?style=flat-square" alt="Starting Kubescape and Krkn"/></a>
+</td>
+</tr>
+</table>
 
 ---
 
-## 📊 GitHub Analytics
+<h2 align="center">📊 GitHub Analytics</h2>
 
 <p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Epic-Drytu&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Epic-Drytu&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Epic-Drytu&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Epic-Drytu&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Most used languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Epic-Drytu&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=Epic-Drytu&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub contribution streak" />
 </p>
 
 ---
 
-## 🐍 Contribution Graph
+<h2 align="center">🐍 Contribution Graph</h2>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Epic-Drytu/Epic-Drytu/output/github-contribution-grid-snake-dark.svg" alt="Contribution graph animation" />
@@ -92,14 +146,14 @@ Building, breaking, and understanding systems — one experiment at a time.
 
 ---
 
-## 🤝 Connect With Me
+<h2 align="center">🤝 Connect With Me</h2>
 
-<p align="left">
+<p align="center">
   <a href="https://github.com/Epic-Drytu">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
   </a>
   <a href="https://www.linkedin.com/in/harshilsrivastava/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" />
   </a>
 </p>
 
