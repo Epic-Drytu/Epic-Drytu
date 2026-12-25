@@ -36,6 +36,7 @@
 <h3 align="center">Languages</h3>
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&amp;logo=go&amp;logoColor=white" alt="Go" />
   <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&amp;logo=c&amp;logoColor=black" alt="C" />
   <img src="https://img.shields.io/badge/Bash-121011?style=for-the-badge&amp;logo=gnubash&amp;logoColor=white" alt="Bash" />
 </p>
@@ -45,14 +46,17 @@
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&amp;logo=amazonwebservices&amp;logoColor=white" alt="AWS" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&amp;logo=linux&amp;logoColor=black" alt="Linux" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&amp;logo=kubernetes&amp;logoColor=white" alt="Kubernetes" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" />
 </p>
 
 <h3 align="center">Networking &amp; Tools</h3>
 <p align="center">
   <img src="https://img.shields.io/badge/Computer_Networks-0078D4?style=for-the-badge&amp;logo=cisco&amp;logoColor=white" alt="Networking" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&amp;logo=visualstudiocode&amp;logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&amp;logo=trivy&amp;logoColor=white" alt="Trivy" />
+  <img src="https://img.shields.io/badge/MCP-181717?style=for-the-badge&amp;logo=modelcontextprotocol&amp;logoColor=white" alt="MCP" />
 </p>
 
 ---
