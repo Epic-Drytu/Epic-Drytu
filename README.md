@@ -90,8 +90,8 @@
   <a href="https://github.com/kubescape"><img src="https://github.com/kubescape.png" width="64" alt="Kubescape"/></a><br/>
   <b>Kubescape</b><br/>
   <sub>CNCF · MCP fixes, tests &amp; review</sub><br/><br/>
-  <a href="https://github.com/kubescape/kubescape/pull/7234"><img src="https://img.shields.io/badge/1-merged-2ea44f?style=flat-square" alt="1 merged PR in Kubescape"/></a>
-  <a href="https://github.com/search?q=is%3Apr+author%3AEpic-Drytu+org%3Akubescape+is%3Aopen&amp;type=pullrequests"><img src="https://img.shields.io/badge/2-in%20review-e3b341?style=flat-square" alt="2 PRs in review in Kubescape"/></a>
+  <a href="https://github.com/search?q=is%3Apr+author%3AEpic-Drytu+org%3Akubescape+is%3Amerged&amp;type=pullrequests"><img src="https://img.shields.io/badge/3-merged-2ea44f?style=flat-square" alt="3 merged PRs in Kubescape"/></a>
+  <a href="https://github.com/kubescape/operator/pull/724"><img src="https://img.shields.io/badge/1-in%20review-e3b341?style=flat-square" alt="1 PR in review in Kubescape"/></a>
   <a href="https://github.com/kubescape/synchronizer/pull/243"><img src="https://img.shields.io/badge/1-reviewed-0969da?style=flat-square" alt="1 PR reviewed in Kubescape"/></a>
 </td>
 </tr>
